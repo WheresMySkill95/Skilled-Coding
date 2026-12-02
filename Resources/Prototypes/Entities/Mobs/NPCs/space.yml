@@ -120,7 +120,6 @@
   components:
   - type: SalvageMobRestrictions
 
-
 - type: entity
   name: space kangaroo
   id: MobKangarooSpace
